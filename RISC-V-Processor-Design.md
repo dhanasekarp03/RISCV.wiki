@@ -1,40 +1,57 @@
-## Designing a RISCv Processor that performs basic operations.
+## INTRODUCTION
+## PROJECT GOAL
+ 
+Goal is to design a RISCv processor that performs basic arithmetic , logical and comparison operations.
 
-**1. simple implementation of RISC-V subset. This simple implementation covers loadword (ld), storeword (sd), branch if equal (beq), and the    arithmetic-logical instructions add, sub, and, and or operations**
-    
-<img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4" width=40% height=40%>
+Instruction given : 
+* ADD 
+* SUB 
+* OR 
+* AND 
+* XOR 
+* SLT
+
+## DESIGN OVERVIEW
+
+This simple implementation covers how loadword (ld), storeword (sd), branch if equal (beq), and the    arithmetic-logical instructions add, sub, and, and or operations
+
+   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4" width=40% height=40%>
+
+                              Simple implementation of RISC-V subset design 
                  
-                          RISCv subset
-
-
-
-2.  We modified the design as per our specification that performs basic operations 
-* Addition 
-* Subtraction
-* logical or
-* logical and
-* bitwise xor
-* less than 
-
-
- <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=50% height=50%>
+We modified above design as per our specification given to us. 
+ 
+   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=50% height=50%>
   
-                             Simple RISCv PROCESSOR design
+                               Simple RISCv PROCESSOR design
+
+
+ **PC (Program Counter) :** this will basically points to the instruction set that has to get executed based on address.
+ 
+ **Adder :** to increment the PC value 4 times.
+
+ **Instruction memory :** consists of instruction set in binary format. 
+
+ **Register file :** consists of 32 general purpose registers & holds value in each register.
+
+ **ALU :** Gets input from registers performs the operation based on ALU control signal.
+
+ **Control path :** control the flow of data and instructions through the processor. includes  instruction decoder, control unit, and program counter.
+
+  **Data path :** in processor is responsible for performing arithmetic and logical operations on data.
+
+## IMPLEMENTATION STEPS
+
+1. selecting the type of instruction to perform given operations.
+
+2. converting the assembly code of RISCv into machine code which is of 32 bits.
+
+3. we stored those machine code INSTRUCTION MEMEORY.
+
+![WhatsApp Image 2024-03-21 at 10 19 10 PM](https://github.com/dhanasekarp03/RISCV/assets/126143349/f77fb7cb-22fc-4cda-8612-c25fde21882b)
 
 
 
 
+ 
 
-**Designing a Processor using ALU unit to perform different operations by dividing it into different cycles.**
-
-* Firstly the program counter(PC) supplies the address of an instruction to be executed and points to the memory location where the next instruction is stored.
-
-* The processor fetches the instruction from memory based on the address and then stores it in a special register within the processor.
-
-* Then the processor decodes it to determine the operation to be performed and the operands involved.
-
-* These operands could be stored in registers, memory locations, or immediate values within the instruction itself after reading.
-
-* Lastly the processor executes the operation specified by the instruction.
-
-* For example, in the case of an ADD operation, the processor reads the values from the specified registers or memory locations, adds the values of the operands together and executes.
