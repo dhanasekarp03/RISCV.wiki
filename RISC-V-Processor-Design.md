@@ -6,8 +6,8 @@ Goal is to design a RISCv processor that performs basic arithmetic , logical and
 Instruction given : 
 * ADD 
 * SUB 
-* OR 
-* AND 
+* LOGICAL OR 
+* LOGICAL AND 
 * XOR 
 * SLT
 
@@ -91,7 +91,59 @@ We modified above design as per our specification given to us.
 ```
  **Register file**
 ```verilog
- 
+    for (int i = 0; i < 32; i++)
+         reg_memory[i] = i;   //initialize registers with some values
+    
+
+    assign read_data1 = reg_memory[read_reg_num1]; //// The register file will always output the values corresponding to read register numbers
+    assign read_data2 = reg_memory[read_reg_num2];
+```
+ **ALU**
+```verilog
+case(alu_control)
+
+        4'b0000: alu_result = in1+in2;
+        4'b0001: alu_result = in1-in2;
+        4'b0010: alu_result = in1 || in2;
+        4'b0011: alu_result = in1 &&in2;
+        4'b0100: alu_result = in1^in2;
+        4'b0101: begin 
+            if(in1<in2)
+            alu_result = 1;
+            else
+            alu_result = 0;
+        end
+endcase
+
+```
+ **Controlpath**
+```verilog
+always @(funct3 or funct7 or opcode)
+    begin
+        if (opcode == 7'b0110011) begin // R-type instructions
+
+            regwrite_control = 1;
+
+            case (funct3)
+                0: begin
+                    if(funct7 == 0)
+                    alu_control = 4'b0000; // ADD
+                    else if(funct7 == 32)
+                    alu_control = 4'b0001; // SUB
+                    end
+              
+                6: alu_control = 4'b0010; // logical OR
+                7: alu_control = 4'b0011; // logicalAND
+                4: alu_control = 4'b0100; // XOR
+	        2: alu_control = 4'b0101; // SLT
+```
+ **Datapath**
+```verilog
+`include "REG_FILE.v"
+`include "ALU.v"
+
+ instantiate both alu and reg file module
+```
 
                                    
 
