@@ -21,7 +21,7 @@ This simple implementation covers how loadword (ld), storeword (sd), branch if e
                  
 We modified above design as per our specification given to us. 
  
-   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=70% height=70%>
+   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=65% height=65%>
   
                                Simple RISCv PROCESSOR design
 
