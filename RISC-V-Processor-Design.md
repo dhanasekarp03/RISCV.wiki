@@ -15,13 +15,13 @@ Instruction given :
 
 This simple implementation covers how loadword (ld), storeword (sd), branch if equal (beq), and the    arithmetic-logical instructions add, sub, and, and or operations
 
-   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4" width=40% height=40%>
+   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4" width=50% height=50%>
 
                               Simple implementation of RISC-V subset design 
                  
 We modified above design as per our specification given to us. 
  
-   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=50% height=50%>
+   <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=70% height=70%>
   
                                Simple RISCv PROCESSOR design
 
