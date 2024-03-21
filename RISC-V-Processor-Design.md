@@ -48,7 +48,11 @@ We modified above design as per our specification given to us.
 
 3. we stored those machine code INSTRUCTION MEMEORY.
 
-![WhatsApp Image 2024-03-21 at 10 19 10 PM](https://github.com/dhanasekarp03/RISCV/assets/126143349/f77fb7cb-22fc-4cda-8612-c25fde21882b)
+    <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/f77fb7cb-22fc-4cda-8612-c25fde21882b" width=60% height=60%>
+
+                                      R FORMAT INSTRUCTION SET
+
+4. 
 
 
 
