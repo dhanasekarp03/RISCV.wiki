@@ -62,6 +62,7 @@ We modified above design as per our specification given to us.
 
 ## 5.SIMULATION RESULT
 
+![image](https://github.com/dhanasekarp03/RISCV/assets/126799964/1444cc82-4b2c-4d91-852f-2ae3b73b077a)
 
 
 
