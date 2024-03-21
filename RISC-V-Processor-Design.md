@@ -1,5 +1,5 @@
-## INTRODUCTION
-## PROJECT GOAL
+## 1.INTRODUCTION
+## 2.PROJECT GOAL
  
 Goal is to design a RISCv processor that performs basic arithmetic , logical and comparison operations.
 
@@ -11,7 +11,7 @@ Instruction given :
 * XOR 
 * SLT
 
-## DESIGN OVERVIEW
+## 3.DESIGN OVERVIEW
 
 This simple implementation covers how loadword (ld), storeword (sd), branch if equal (beq), and the    arithmetic-logical instructions add, sub, and, and or operations
 
@@ -40,7 +40,7 @@ We modified above design as per our specification given to us.
 
   **Data path :** in processor is responsible for performing arithmetic and logical operations on data.
 
-## IMPLEMENTATION STEPS
+## 4.IMPLEMENTATION STEPS
 
 1. selecting the type of instruction to perform given operations.
 
@@ -60,7 +60,7 @@ We modified above design as per our specification given to us.
 
 6. Verified the design using test bench code
 
-## SIMULATION RESULT
+## 5.SIMULATION RESULT
 
 
 
