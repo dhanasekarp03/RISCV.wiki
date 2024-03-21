@@ -1,3 +1,10 @@
+Designing a RISCv Processor that performs basic operations.
+
+
+![image](https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4)
+
+
+
 **Designing a Processor using ALU unit to perform different operations by dividing it into different cycles.**
 
 * Firstly the program counter(PC) supplies the address of an instruction to be executed and points to the memory location where the next instruction is stored.
