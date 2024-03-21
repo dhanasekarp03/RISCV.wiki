@@ -52,7 +52,17 @@ We modified above design as per our specification given to us.
 
                                       R FORMAT INSTRUCTION SET
 
-4. 
+4. Example for ADD INSTRUCTION 
+
+  <p align=center> <img src="https://github.com/dhanasekarp03/RISCV/assets/103250421/c36cd9d3-8395-4e05-b87f-442881c47237" width=75% height=75%>
+
+5. We designed processor using verilog code.
+
+6. Verified the design using test bench code
+
+## SIMULATION RESULT
+
+
 
 
 
