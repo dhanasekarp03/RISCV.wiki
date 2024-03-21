@@ -54,7 +54,7 @@ We modified above design as per our specification given to us.
 
 4. Example for ADD INSTRUCTION 
 
-  <p align=center> <img src="https://github.com/dhanasekarp03/RISCV/assets/103250421/c36cd9d3-8395-4e05-b87f-442881c47237" width=75% height=75%>
+  <p align=center> <img src="https://github.com/dhanasekarp03/RISCV/assets/103250421/c36cd9d3-8395-4e05-b87f-442881c47237" width=85% height=85%>
 
 5. We designed processor using verilog code.
 
