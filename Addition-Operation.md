@@ -5,4 +5,6 @@
 
 ### Block diagram illustrating the Addition Operation 
 
-<p align=center> <img src="https://github.com/dhanasekarp03/RISCV/assets/103250421/10b8b6e7-e230-4727-9d90-bb3b3c0d5147" width=75% height=75%>
+<p align=center> <img src="https://github.com/dhanasekarp03/RISCV/assets/103250421/c36cd9d3-8395-4e05-b87f-442881c47237" width=75% height=75%>
+
+
