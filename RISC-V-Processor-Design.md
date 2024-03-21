@@ -1,7 +1,27 @@
-Designing a RISCv Processor that performs basic operations.
+## Designing a RISCv Processor that performs basic operations.
+
+**1. simple implementation of RISC-V subset. This simple implementation covers loadword (ld), storeword (sd), branch if equal (beq), and the    arithmetic-logical instructions add, sub, and, and or operations**
+    
+<img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4" width=40% height=40%>
+                 
+                          RISCv subset
 
 
-![image](https://github.com/dhanasekarp03/RISCV/assets/126143349/ba1df79b-eb5d-46a2-ac5f-6fb089f256d4)
+
+2.  We modified the design as per our specification that performs basic operations 
+* Addition 
+* Subtraction
+* logical or
+* logical and
+* bitwise xor
+* less than 
+
+
+ <img src="https://github.com/dhanasekarp03/RISCV/assets/126143349/43a843ce-8e66-469c-940e-b78e0dff8c06" width=50% height=50%>
+  
+                             Simple RISCv PROCESSOR design
+
+
 
 
 
