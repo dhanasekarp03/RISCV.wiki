@@ -156,6 +156,11 @@ always @(funct3 or funct7 or opcode)
 
 
 
+https://github.com/dhanasekarp03/RISCV/assets/126143349/b382ae3f-707b-4dcc-82c8-b5935217b272
+
+
+
+
 
  
 
