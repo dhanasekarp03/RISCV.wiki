@@ -152,8 +152,7 @@ always @(funct3 or funct7 or opcode)
 
 ## 5.SIMULATION RESULT
 
-![image](https://github.com/dhanasekarp03/RISCV/assets/126799964/1444cc82-4b2c-4d91-852f-2ae3b73b077a)
-
+![image](https://github.com/dhanasekarp03/RISCV/assets/126799964/95af5b0d-7170-4932-839d-cd8438e04db8)
 
 
 
