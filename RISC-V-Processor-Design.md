@@ -62,32 +62,26 @@ We modified above design as per our specification given to us.
 ```verilog
   always @(posedge clock or posedge reset) 
   begin
-    if (reset == 1) begin
+    if (reset == 1) 
         PC <= 0;  // clears the PC
-    end
-    else if (count > 0) begin
+    else 
         PC <= PC + 4; increment PC on posedge clk
-    end
-    else begin
-        PC <= PC;
-        count <= count + 1;
-    end
   end
  
 ```
  **INSTRUCTION MEMORY**
 ```verilog
  // Setting 32-bit instruction: add t1, s0, s1 => 0x00940333 
-            Memory[3] = 8'h00;
-            Memory[2] = 8'h94;
-            Memory[1] = 8'h03;
-            Memory[0] = 8'h33;
+            Memory[7] = 8'h00;
+            Memory[6] = 8'h94;
+            Memory[5] = 8'h03;
+            Memory[4] = 8'h33;
 
             // Setting 32-bit instruction: sub t2, s3, s2 => 0x412983b3
-            Memory[7] = 8'h41;
-            Memory[6] = 8'h29;
-            Memory[5] = 8'h83;
-            Memory[4] = 8'hb3;
+            Memory[11] = 8'h41;
+            Memory[10] = 8'h29;
+            Memory[9] = 8'h83;
+            Memory[8] = 8'hb3;
 ```
  **Register file**
 ```verilog
